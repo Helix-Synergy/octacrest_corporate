@@ -20,6 +20,8 @@ import PeptidesPage from './pages/PeptidesPage';
 import PrivacyPolicyPage from './pages/PrivacyPolicyPage';
 import TermsPage from './pages/TermsPage';
 import DataDeletionPage from './pages/DataDeletionPage';
+import VerticalPaymentPage from './pages/VerticalPaymentPage';
+import ExternalPaymentGateway from './pages/ExternalPaymentGateway';
 // --- END NEW IMPORTS ---
 
 const theme = createTheme({
@@ -104,6 +106,8 @@ function App() {
                         <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
                         <Route path="/terms-of-service" element={<TermsPage />} />
                         <Route path="/data-deletion" element={<DataDeletionPage />} />
+                        <Route path="/pay/:verticalName" element={<VerticalPaymentPage />} />
+                        <Route path="/gateway" element={<ExternalPaymentGateway />} />
                         {/* --- END NEW ROUTES --- */}
                     </Routes>
                 </Layout>

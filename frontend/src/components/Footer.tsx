@@ -87,7 +87,7 @@ const Footer: React.FC = () => (
       <IconButton
         aria-label="Instagram"
         color="inherit"
-        href="https://www.instagram.com/octacrestcorporate/" // REPLACE WITH ACTUAL LINK
+        href="https://www.instagram.com/info.octacrest?igsh=NmRzOXkzeWNwdXAx/" // REPLACE WITH ACTUAL LINK
         target="_blank"
         rel="noopener noreferrer"
         sx={{ '&:hover': { color: '#E4405F' } }}
