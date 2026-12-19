@@ -1,11 +1,9 @@
 const express = require('express');
 const router = express.Router();
-
-// Import controller
 const { createContact, getContacts } = require('../Controller/formcontroller');
+const requireAdmin = require('../middleware/requireAdmin');
 
-// Routes
-router.post('/contact', createContact);   // Create a new contact
-router.get('/contacts', getContacts);    // Get all contacts
+router.post('/contact', createContact);
+router.get('/contacts', requireAdmin, getContacts);
 
 module.exports = router;
